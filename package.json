@@ -4,7 +4,6 @@
   "dependencies": {
     "fomantic-ui": "^2.9.4",
     "jquery": "^3.4.1",
-    "snyk": "^1.1297.3",
     "stimulus": "^2.0.0",
     "yamljs": "^0.2.4"
   },
@@ -14,7 +13,6 @@
     "watch": "encore dev --watch",
     "build": "encore production --progress"
   },
-  "snyk": true,
   "devDependencies": {
     "@babel/core": "^8.0.0",
     "@babel/preset-env": "^8.0.0",
@@ -32,10 +30,19 @@
     "@octokit/core": "^5.2.2",
     "@octokit/rest": "^20.1.2",
     "js-beautify": {
-      "glob": "^14.0.2"
+      "glob": "^14.0.6"
     },
     "editorconfig": {
       "minimatch": "^11.0.1"
+    },
+    "rimraf": {
+      "glob": "^14.0.6"
+    },
+    "yamljs": {
+      "glob": "^14.0.6"
+    },
+    "css-select": {
+      "css-what": "^8.1.0"
     }
   }
 }
