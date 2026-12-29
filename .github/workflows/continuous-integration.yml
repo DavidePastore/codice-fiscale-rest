@@ -3,6 +3,20 @@ name: Continuous Integration
 on: [push, pull_request]
 
 jobs:
+  security-audit:
+    runs-on: ubuntu-latest
+    name: Composer security audit
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+
+      - name: Audit locked PHP dependencies
+        run: composer audit --locked --abandoned=report
+
   quality:
     runs-on: ${{ matrix.operating-system }}
     strategy:
