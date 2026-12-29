@@ -1,4 +1,5 @@
 {
+  "name": "codice-fiscale-rest",
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
