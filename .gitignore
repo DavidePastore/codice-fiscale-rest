@@ -28,3 +28,7 @@ yarn-error.log
 
 composer.phar
 /public/semantic/
+
+###> JetBrains IDEs ###
+/.idea/
+###< JetBrains IDEs ###
